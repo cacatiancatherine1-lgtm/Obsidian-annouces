@@ -1,0 +1,15 @@
+name: obsidian-announce
+version: 1.0.0
+main: com.obsidian.announce.ObsidianAnnounce
+api-version: '1.21'
+description: Clean announcement plugin for Obsidian SMP
+commands:
+  announce:
+    description: Send a server-wide announcement
+    usage: /announce <message>
+    aliases: [bc, broadcast, alert]
+permissions:
+  obsidian.announce:
+    description: Allows the admin to broadcast announcements
+    default: op
+    
